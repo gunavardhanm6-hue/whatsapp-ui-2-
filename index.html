@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WhatsApp Web Clone</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <header class="sidebar-header">
+        <div class="profile"></div>
+        <div class="title">WhatsApp</div>
+      </header>
+      <div class="search-box">
+        <input type="text" id="contactSearch" placeholder="Search or start new chat" />
+      </div>
+      <div class="contact-list" id="contactList"></div>
+    </aside>
+
+    <main class="chat-panel">
+      <header class="chat-header">
+        <div class="chat-info">
+          <div class="chat-avatar"></div>
+          <div>
+            <div class="chat-name" id="chatName">Select a chat</div>
+            <div class="chat-status" id="chatStatus">Online</div>
+          </div>
+        </div>
+        <div class="chat-actions">
+          <button id="audioButton" title="Start audio call">🔊 Audio</button>
+          <button id="videoButton" title="Start video call">📹 Video</button>
+        </div>
+      </header>
+
+      <section class="messages" id="messageArea"></section>
+
+      <footer class="chat-input">
+        <input type="text" id="messageInput" placeholder="Type a message" />
+        <button id="sendButton">Send</button>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
